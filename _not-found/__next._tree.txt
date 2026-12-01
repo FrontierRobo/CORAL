@@ -1,0 +1,4 @@
+:HL["/CORAL/_next/static/chunks/09v7uj9dx0si6.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"NFtSPF7FDuT4c4WP8AU2C","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
